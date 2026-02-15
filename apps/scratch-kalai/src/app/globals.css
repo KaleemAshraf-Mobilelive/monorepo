@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Tokens (from Figma) */
+  --color-primary-700: #1A56DB;
+  --color-gray-50: #F9FAFB;
+  --color-gray-200: #E5E7EB;
+  --color-gray-300: #D1D5DB;
+  --color-gray-500: #6B7280;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2A37;
+  --color-gray-900: #111928;
+  --color-social-twitter: #1DA1F2;
+  --color-white: #FFFFFF;
+  --color-red-500: #EF4444;
+  --color-green-500: #22C55E;
+
+  /* Typography */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  /* Border Radius */
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Semantic tokens */
+:root {
+  --color-primary: var(--color-primary-700);
+  --color-input-bg: var(--color-gray-50);
+  --color-input-border: var(--color-gray-300);
+  --color-input-placeholder: var(--color-gray-500);
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-700);
+  --color-text-label: var(--color-gray-900);
+  --color-link: var(--color-social-twitter);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-green-500);
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
